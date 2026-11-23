@@ -1,11 +1,11 @@
 # Nexus DRF API
 Developed by, [Dan Pearce](https://danpearce.software/)
 
-[View the live application](https://ci-pp5-nexus-drf-danpearce.herokuapp.com/)
+[View the live application](https://nexus-api.danielpearce.co.uk/)
 
 The Nexus DRF API has been built for the purposes of providing data to the Nexus application. The API project has been built using the Django REST Framework.
 
-[View the live Nexus application here](https://ci-pp5-nexus-danpearce.herokuapp.com/)
+[View the live Nexus application here](https://nexus.danielpearce.co.uk/)
 
 [View the Nexus GitHub page here](https://github.com/DanPearce/CI_PP5_Nexus)
 
