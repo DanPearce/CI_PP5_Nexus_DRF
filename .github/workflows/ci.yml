@@ -1,0 +1,33 @@
+# Runs the checks on every pull request and every push to main. Keep the job name "test".
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Check the project and run the tests
+        env:
+          DATABASE_URL: sqlite:///ci.sqlite3
+          ALLOWED_HOST: localhost
+          CLIENT_ORIGIN: http://localhost:3000
+        run: |
+          export SECRET_KEY="$(openssl rand -hex 24)"
+          export CLOUDINARY_URL="cloudinary://ci:$(openssl rand -hex 8)@ci"
+          python manage.py check
+          python manage.py test
