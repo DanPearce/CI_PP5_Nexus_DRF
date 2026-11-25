@@ -212,6 +212,9 @@ The following steps can be followed to clone the project:
 6. In the terminal type git clone and followed by the URL you selected earlier.
 7. The project will be cloned to the location chosen.
 
+### Live site
+The live site is at <https://nexus-api.danielpearce.co.uk/>. The pages are checked automatically on every change.
+
 ## Credits
 ### Code
 I learnt how to create this project using the code from my course with Code Institute. 
