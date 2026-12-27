@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, cipp-ci]
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v7.0.1
